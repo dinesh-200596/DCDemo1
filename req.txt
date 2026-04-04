@@ -3,3 +3,7 @@ This is chat application
 Emoji
 Type option
 Vibrant
+
+Dark mode
+Video Call
+Audio call
