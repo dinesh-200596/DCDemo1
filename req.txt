@@ -7,3 +7,7 @@ Vibrant
 Dark mode
 Video Call
 Audio call
+
+Payment Option
+Send Money
+Receive meoney
